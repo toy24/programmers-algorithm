@@ -2,7 +2,9 @@
   "name": "programmers-algorithm",
   "version": "0.1.0",
   "description": "",
-  "scripts": {},
+  "scripts": {
+    "test": "jest"
+  },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/toy24/programmers-algorithm.git"
