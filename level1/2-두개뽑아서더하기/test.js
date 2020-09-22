@@ -7,13 +7,16 @@ const ekshin = require('./ekshin');
 const readFileAsync = promisify(readFile);
 
 let data = {};
-beforeAll(async () => {
+beforeEach(async () => {
   const rawData = await readFileAsync(path.join(__dirname, 'data.json'));
   data = JSON.parse(rawData);
 });
 
 describe('두개뽑아서더하기 테스트', () => {
   it('@ekshin', () => {
+    expect(ekshin(...data.parameters)).toEqual(data.expected);
+  });
+  it('@hykim', () => {
     expect(ekshin(...data.parameters)).toEqual(data.expected);
   });
 });
