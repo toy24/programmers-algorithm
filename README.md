@@ -4,3 +4,7 @@
 
 - 문제 및 제출 코드, 힌트를 블로그나 SNS에 게재할 경우 법적 제재를 받을 수 있습니다.
 - 프라이빗 레포에서만 운용합니다.
+
+## Commit Convention
+
+Commit Convention은 [conventional-changelog/commitlint](https://github.com/conventional-changelog/commitlint#readme)을 따릅니다.
