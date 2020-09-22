@@ -9,6 +9,10 @@
 
 - Commit Convention은 [conventional-changelog/commitlint](https://github.com/conventional-changelog/commitlint#readme)을 따릅니다.
 
+### 링크
+
+[Commit Guide 한글 문서](https://www.conventionalcommits.org/ko/v1.0.0/)
+
 ## Branch Rule
 
 - 브랜치는 각 개발자명으로 진행해주세요.
