@@ -21,3 +21,5 @@ function solution(board, moves) {
   }
   return answer;
 }
+
+module.exports = solution;
