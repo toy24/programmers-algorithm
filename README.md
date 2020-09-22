@@ -7,4 +7,9 @@
 
 ## Commit Convention
 
-Commit Convention은 [conventional-changelog/commitlint](https://github.com/conventional-changelog/commitlint#readme)을 따릅니다.
+- Commit Convention은 [conventional-changelog/commitlint](https://github.com/conventional-changelog/commitlint#readme)을 따릅니다.
+
+## Branch Rule
+
+- 브랜치는 각 개발자명으로 진행해주세요.
+- `master` 브랜치 푸쉬는 지양해주시고, `Pull Requests` 를 활용해주세요.
