@@ -12,4 +12,5 @@
 ## Branch Rule
 
 - 브랜치는 각 개발자명으로 진행해주세요.
-- `master` 브랜치 푸쉬는 지양해주시고, `Pull Requests` 를 활용해주세요.
+- 기본 브랜치 이름은 `main` 입니다.
+- `main` 브랜치 푸쉬는 지양해주시고, `Pull Requests` 를 활용해주세요.
