@@ -3,6 +3,7 @@ const path = require('path');
 const { promisify } = require('util');
 
 const hykim = require('./hykim');
+const ekshin = require('./ekshin');
 
 const readFileAsync = promisify(readFile);
 
@@ -16,4 +17,8 @@ describe('완주하지못한선수 테스트', () => {
   it('@hykim', () => {
     expect(hykim(...data.parameters)).toEqual(data.expected);
   });
+
+  it('@ekshin', () => {
+    expect(ekshin(...data.parameters)).toEqual(data.expected);
+  })
 });
