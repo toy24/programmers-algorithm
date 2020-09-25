@@ -4,3 +4,8 @@ node_modules
 # Gradle
 .gradle
 build/
+
+# Eclipse
+/.classpath
+/.settings/
+/.project
