@@ -1,24 +1,33 @@
-const { readFile } = require('fs');
-const path = require('path');
-const { promisify } = require('util');
+const cloneDeep = require('lodash.clonedeep');
 
 const hykim = require('./hykim');
 const ekshin = require('./ekshin');
-
-const readFileAsync = promisify(readFile);
-
-let data = {};
-beforeEach(async () => {
-  const rawData = await readFileAsync(path.join(__dirname, 'data.json'));
-  data = JSON.parse(rawData);
-});
+const ghkim = require('./ghkim');
 
 describe('완주하지못한선수 테스트', () => {
-  it('@hykim', () => {
-    expect(hykim(...data.parameters)).toEqual(data.expected);
+  const data = [
+    [['leo', 'kiki', 'eden'], ['eden', 'kiki'], 'leo'],
+    [
+      ['marina', 'josipa', 'nikola', 'vinko', 'filipa'],
+      ['josipa', 'filipa', 'marina', 'nikola'],
+      'vinko',
+    ],
+    [
+      ['mislav', 'stanko', 'mislav', 'ana'],
+      ['stanko', 'ana', 'mislav'],
+      'mislav',
+    ],
+  ];
+
+  it.each(cloneDeep(data))('@hykim', (participant, completion, expected) => {
+    expect(hykim(participant, completion)).toEqual(expected);
   });
 
-  it('@ekshin', () => {
-    expect(ekshin(...data.parameters)).toEqual(data.expected);
+  it.each(cloneDeep(data))('@ekshin', (participant, completion, expected) => {
+    expect(ekshin(participant, completion)).toEqual(expected);
+  });
+
+  it.each(cloneDeep(data))('@ghkim', (participant, completion, expected) => {
+    expect(ghkim(participant, completion)).toEqual(expected);
   });
 });
