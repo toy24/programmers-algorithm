@@ -13,7 +13,7 @@ beforeEach(async () => {
   data = JSON.parse(rawData);
 });
 
-describe('완주하지못한선수 테스트', () => {
+describe('모의고사 테스트', () => {
   it('@hykim', () => {
     expect(hykim(...data.parameters)).toEqual(data.expected);
   });
