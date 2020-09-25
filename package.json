@@ -30,5 +30,7 @@
     "post-merge-install": "^0.4.0",
     "prettier": "^2.1.2"
   },
-  "dependencies": {}
+  "dependencies": {
+    "lodash.clonedeep": "^4.5.0"
+  }
 }

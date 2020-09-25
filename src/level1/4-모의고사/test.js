@@ -1,24 +1,22 @@
-const { readFile } = require('fs');
-const path = require('path');
-const { promisify } = require('util');
+const cloneDeep = require('lodash.clonedeep');
 
 const hykim = require('./hykim');
 const ekshin = require('./ekshin');
 
-const readFileAsync = promisify(readFile);
-
-let data = {};
-beforeEach(async () => {
-  const rawData = await readFileAsync(path.join(__dirname, 'data.json'));
-  data = JSON.parse(rawData);
-});
-
 describe('모의고사 테스트', () => {
-  it('@hykim', () => {
-    expect(hykim(...data.parameters)).toEqual(data.expected);
+  const data = [
+    [[1, 2, 3, 4, 5], [1]],
+    [
+      [1, 3, 2, 4, 2],
+      [1, 2, 3],
+    ],
+  ];
+
+  it.each(cloneDeep(data))('@hykim', (answers, expected) => {
+    expect(hykim(answers)).toEqual(expected);
   });
 
-  it('@ekshin', () => {
-    expect(ekshin(...data.parameters)).toEqual(data.expected);
-  })
+  it.each(cloneDeep(data))('@ekshin', (answers, expected) => {
+    expect(ekshin(answers)).toEqual(expected);
+  });
 });

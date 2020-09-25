@@ -8,3 +8,5 @@ function solution(participant, completion) {
     };
     return participant[index];
 }
+
+module.exports = solution;

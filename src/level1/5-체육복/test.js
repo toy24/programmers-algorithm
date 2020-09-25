@@ -1,19 +1,16 @@
-const { readFile } = require('fs');
-const path = require('path');
-const { promisify } = require('util');
+const cloneDeep = require('lodash.clonedeep');
 
 const ekshin = require('./ekshin');
 
-const readFileAsync = promisify(readFile);
-
-let data = {};
-beforeEach(async () => {
-  const rawData = await readFileAsync(path.join(__dirname, 'data.json'));
-  data = JSON.parse(rawData);
-});
-
 describe('체육복 테스트', () => {
-  it('@ekshin', () => {
-    expect(ekshin(...data.parameters)).toEqual(data.expected);
-  })
+  const data = [
+    [5, [2, 4], [1, 3, 5], 5],
+    [5, [2, 4], [3], 4],
+    [3, [3], [1], 2],
+  ];
+
+  it.each(cloneDeep(data))('@ekshin', (n, lost, reserve, expected) => {
+    expect(ekshin(n, lost, reserve)).toEqual(expected);
+  });
+  
 });

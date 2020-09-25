@@ -9,3 +9,5 @@ function solution(numbers) {
     answer.sort((a,b) => a-b);
     return answer;
 }
+
+module.exports = solution;
