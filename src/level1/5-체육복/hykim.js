@@ -37,4 +37,4 @@ function solution(n, lost, reserve) {
   return answer;
 }
 
-module.export = solution;
+module.exports = solution;
