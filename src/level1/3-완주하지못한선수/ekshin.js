@@ -1,4 +1,4 @@
-const solution = (participants, completion) => { 
+const solution = (participants, completion) => {
   participants.sort();
   completion.sort();
 
@@ -7,7 +7,7 @@ const solution = (participants, completion) => {
       return participants[i];
     }
   }
-    
+
   return participants[participants.length - 1];
 };
 
