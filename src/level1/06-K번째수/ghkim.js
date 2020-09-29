@@ -1,13 +1,15 @@
-function solution(numbers) {
-    var answer = new Set();
-    for (var  firstIndex= 0; firstIndex < numbers.length; firstIndex++) {
-        for (var secondIndex = firstIndex +1; secondIndex < numbers.length; secondIndex++) {
-            answer.add(numbers[firstIndex] + numbers[secondIndex]);
+function solution(array, commands) {
+    var answer = [];
+    commands.forEach(elements => {
+        var i = elements[0];
+        var j = elements[1];
+        var k = elements[2];
+        if (i === j) {
+            answer.push(array[i-1]);
+        } else {
+            answer.push(array.slice(i-1,j).sort((a,b) => a-b)[k-1]);
         }
-    }
-    answer = [...answer];
-    answer.sort((a,b) => a-b);
+    });
     return answer;
 }
-
 module.exports = solution;
