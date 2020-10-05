@@ -10,13 +10,16 @@
 ## Commit Convention
 
 - Commit Convention은 [conventional-changelog/commitlint](https://github.com/conventional-changelog/commitlint#readme)을 따릅니다.
-
-### 링크
-
-[Commit Guide 한글 문서](https://www.conventionalcommits.org/ko/v1.0.0/)
+- [Commit Guide 한글 문서](https://www.conventionalcommits.org/ko/)
 
 ## Branch Rule
 
 - 브랜치는 각 개발자명으로 진행해주세요.
 - 기본 브랜치 이름은 `main` 입니다.
 - `main` 브랜치 푸쉬는 지양해주시고, `Pull Requests` 를 활용해주세요.
+
+## TODO
+
+- [ ] test: JUnit5 환경을 위한 폴더 구조 재정렬
+- [ ] test: Unit5 테스트 환경 마련
+- [ ] build(ci): Code Coverage
