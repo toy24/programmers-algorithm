@@ -3,6 +3,7 @@ const cloneDeep = require('lodash.clonedeep');
 const ekshin = require('./ekshin');
 const hykim = require('./hykim');
 const ghkim = require('./ghkim');
+const jhchoi = require('./jhchoi');
 
 describe('크레인인형뽑기 테스트', () => {
   const data = [
@@ -29,5 +30,9 @@ describe('크레인인형뽑기 테스트', () => {
 
   it.each(cloneDeep(data))('@ghkim', (board, moves, expected) => {
     expect(ghkim(board, moves)).toBe(expected);
+  });
+
+  it.each(cloneDeep(data))('@jhchoi', (board, moves, expected) => {
+    expect(jhchoi(board, moves)).toBe(expected);
   });
 });
