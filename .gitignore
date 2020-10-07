@@ -9,3 +9,6 @@ build/
 /.classpath
 /.settings/
 /.project
+
+# mac
+.DS_Store
