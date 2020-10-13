@@ -21,5 +21,5 @@
 ## TODO
 
 - [ ] test: JUnit5 환경을 위한 폴더 구조 재정렬
-- [ ] test: Unit5 테스트 환경 마련
+- [ ] test: JUnit5 테스트 환경 마련
 - [ ] build(ci): Code Coverage
