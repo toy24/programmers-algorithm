@@ -1,0 +1,14 @@
+const cloneDeep = require('lodash.clonedeep');
+
+const hykim = require('./hykim');
+
+describe('최대공약수와 최소공배수', () => {
+  const data = [
+    [3, 12, [3, 12]],
+    [2, 5, [1, 10]],
+  ];
+
+  it.each(cloneDeep(data))('@hykim', (n, m, expected) => {
+    expect(hykim(n, m)).toEqual(expected);
+  });
+});
