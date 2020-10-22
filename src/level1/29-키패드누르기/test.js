@@ -9,7 +9,7 @@ describe('키패드 누르기', () => {
     [[1, 2, 3, 4, 5, 6, 7, 8, 9, 0], 'right', 'LLRLLRLLRL'],
   ];
 
-  it.each(cloneDeep(data))('@hykim', (n, expected) => {
-    expect(hykim(n)).toEqual(expected);
+  it.each(cloneDeep(data))('@hykim', (numbers, hand, expected) => {
+    expect(hykim(numbers, hand)).toEqual(expected);
   });
 });
