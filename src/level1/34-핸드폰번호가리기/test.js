@@ -1,6 +1,7 @@
 const cloneDeep = require('lodash.clonedeep');
 
 const hykim = require('./hykim');
+const ekshin = require('./ekshin');
 
 describe('핸드폰 번호 가리기', () => {
   const data = [
