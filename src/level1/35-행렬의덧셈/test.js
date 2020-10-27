@@ -1,7 +1,6 @@
 const cloneDeep = require('lodash.clonedeep');
 
 const hykim = require('./hykim');
-const ekshin = require('./ekshin');
 
 describe('행렬의 덧셈', () => {
   const data = [
