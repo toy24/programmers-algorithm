@@ -2,6 +2,7 @@ const cloneDeep = require('lodash.clonedeep');
 
 const ekshin = require('./ekshin');
 const hykim = require('./hykim');
+const jhchoi = require('./jhchoi');
 
 describe('문자열 내 p와 y의 개수', () => {
   const data = [
@@ -14,5 +15,8 @@ describe('문자열 내 p와 y의 개수', () => {
   });
   it.each(cloneDeep(data))('@hykim', (s, expected) => {
     expect(hykim(s)).toEqual(expected);
+  });
+  it.each(cloneDeep(data))('@jhchoi', (s, expected) => {
+    expect(jhchoi(s)).toEqual(expected);
   });
 });

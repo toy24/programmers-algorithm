@@ -2,6 +2,7 @@ const cloneDeep = require('lodash.clonedeep');
 
 const hykim = require('./hykim');
 const ekshin = require('./ekshin');
+const jhchoi = require('./jhchoi');
 
 describe('모의고사 테스트', () => {
   const data = [
@@ -14,6 +15,10 @@ describe('모의고사 테스트', () => {
 
   it.each(cloneDeep(data))('@hykim', (answers, expected) => {
     expect(hykim(answers)).toEqual(expected);
+  });
+
+  it.each(cloneDeep(data))('@ekshin', (answers, expected) => {
+    expect(ekshin(answers)).toEqual(expected);
   });
 
   it.each(cloneDeep(data))('@ekshin', (answers, expected) => {
