@@ -8,7 +8,7 @@ describe('예산', () => {
     [[2, 2, 3, 3], 10, 4],
   ];
 
-  it.each(cloneDeep(data))('@hykim', (x, expected) => {
-    expect(hykim(x)).toEqual(expected);
+  it.each(cloneDeep(data))('@hykim', (d, budget, expected) => {
+    expect(hykim(d, budget)).toEqual(expected);
   });
 });
