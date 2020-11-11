@@ -2,6 +2,7 @@ const cloneDeep = require('lodash.clonedeep');
 
 const hykim = require('./hykim');
 const ekshin = require('./ekshin');
+const jhchoi = require('./jhchoi');
 
 describe('키패드 누르기', () => {
   const data = [
@@ -16,5 +17,9 @@ describe('키패드 누르기', () => {
 
   it.each(cloneDeep(data))('@ekshin', (numbers, hand, expected) => {
     expect(ekshin(numbers, hand)).toEqual(expected);
+  });
+
+  it.each(cloneDeep(data))('@jhchoi', (numbers, hand, expected) => {
+    expect(jhchoi(numbers, hand)).toEqual(expected);
   });
 });

@@ -2,6 +2,7 @@ const cloneDeep = require('lodash.clonedeep');
 
 const hykim = require('./hykim');
 const ekshin = require('./ekshin');
+const jhchoi = require('./jhchoi');
 
 describe('행렬의 덧셈', () => {
   const data = [
@@ -32,5 +33,9 @@ describe('행렬의 덧셈', () => {
 
   it.each(cloneDeep(data))('@ekshin', (arr1, arr2, expected) => {
     expect(ekshin(arr1, arr2)).toEqual(expected);
+  });
+
+  it.each(cloneDeep(data))('@jhchoi', (arr1, arr2, expected) => {
+    expect(jhchoi(arr1, arr2)).toEqual(expected);
   });
 });

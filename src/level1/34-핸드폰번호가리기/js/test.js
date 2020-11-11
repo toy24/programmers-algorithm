@@ -2,6 +2,7 @@ const cloneDeep = require('lodash.clonedeep');
 
 const hykim = require('./hykim');
 const ekshin = require('./ekshin');
+const jhchoi = require('./jhchoi');
 
 describe('핸드폰 번호 가리기', () => {
   const data = [
@@ -15,5 +16,9 @@ describe('핸드폰 번호 가리기', () => {
 
   it.each(cloneDeep(data))('@ekshin', (x, expected) => {
     expect(ekshin(x)).toEqual(expected);
+  });
+
+  it.each(cloneDeep(data))('@jhchoi', (x, expected) => {
+    expect(jhchoi(x)).toEqual(expected);
   });
 });

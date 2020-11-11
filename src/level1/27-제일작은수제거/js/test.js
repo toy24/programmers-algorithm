@@ -2,6 +2,7 @@ const cloneDeep = require('lodash.clonedeep');
 
 const ekshin = require('./ekshin');
 const hykim = require('./hykim');
+const jhchoi = require('./jhchoi');
 
 describe('제일 작은 수 제거하기', () => {
   const data = [
@@ -17,5 +18,8 @@ describe('제일 작은 수 제거하기', () => {
   });
   it.each(cloneDeep(data))('@hykim', (n, expected) => {
     expect(hykim(n)).toEqual(expected);
+  });
+  it.each(cloneDeep(data))('@jhchoi', (n, expected) => {
+    expect(jhchoi(n)).toEqual(expected);
   });
 });
