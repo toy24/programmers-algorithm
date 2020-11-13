@@ -2,6 +2,7 @@ const cloneDeep = require('lodash.clonedeep');
 
 const hykim = require('./hykim');
 const ekshin = require('./ekshin');
+const jhchoi = require('./jhchoi');
 
 describe('예산', () => {
   const data = [
@@ -15,5 +16,9 @@ describe('예산', () => {
 
   it.each(cloneDeep(data))('@ekshin', (d, budget, expected) => {
     expect(ekshin(d, budget)).toEqual(expected);
+  });
+
+  it.each(cloneDeep(data))('@jhchoi', (d, budget, expected) => {
+    expect(jhchoi(d, budget)).toEqual(expected);
   });
 });
