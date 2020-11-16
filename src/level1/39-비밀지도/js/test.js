@@ -2,6 +2,7 @@ const cloneDeep = require('lodash.clonedeep');
 
 const hykim = require('./hykim');
 const ekshin = require('./ekshin');
+const jhchoi = require('./jhchoi');
 
 describe('[1차] 비밀지도', () => {
   const data = [
@@ -25,5 +26,9 @@ describe('[1차] 비밀지도', () => {
 
   it.each(cloneDeep(data))('@ekshin', (n, arr1, arr2, expected) => {
     expect(ekshin(n, arr1, arr2)).toEqual(expected);
+  });
+
+  it.each(cloneDeep(data))('@jhchoi', (n, arr1, arr2, expected) => {
+    expect(jhchoi(n, arr1, arr2)).toEqual(expected);
   });
 });
