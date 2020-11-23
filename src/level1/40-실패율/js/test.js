@@ -1,6 +1,7 @@
 const cloneDeep = require('lodash.clonedeep');
 
 const hykim = require('./hykim');
+const ekshin = require('./ekshin');
 
 describe('실패율', () => {
   const data = [
@@ -10,5 +11,9 @@ describe('실패율', () => {
 
   it.each(cloneDeep(data))('@hykim', (N, stages, expected) => {
     expect(hykim(N, stages)).toEqual(expected);
+  });
+
+  it.each(cloneDeep(data))('@ekshin', (N, stages, expected) => {
+    expect(ekshin(N, stages)).toEqual(expected);
   });
 });
