@@ -13,3 +13,5 @@ const solution = (n) => {
 
   return answer;
 };
+
+module.exports = ekshin;
