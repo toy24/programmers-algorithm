@@ -14,4 +14,4 @@ const solution = (n) => {
   return answer;
 };
 
-module.exports = ekshin;
+module.exports = solution;
