@@ -27,7 +27,7 @@
     "@commitlint/cli": "^11.0.0",
     "@commitlint/config-conventional": "^11.0.0",
     "devmoji": "^2.1.11",
-    "husky": "^4.3.0",
+    "husky": "^4.3.6",
     "jest": "^26.6.3",
     "post-merge-install": "^0.4.0",
     "prettier": "^2.1.2"
