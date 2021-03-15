@@ -15,19 +15,11 @@
     "url": "https://github.com/toy24/programmers-algorithm/issues"
   },
   "homepage": "https://github.com/toy24/programmers-algorithm#readme",
-  "husky": {
-    "hooks": {
-      "prepare-commit-msg": "devmoji -e",
-      "commit-msg": "commitlint -E HUSKY_GIT_PARAMS",
-      "post-merge": "post-merge-install",
-      "post-rebase": "post-merge-install"
-    }
-  },
   "devDependencies": {
+    "@arkweid/lefthook": "^0.7.2",
     "@commitlint/cli": "^12.0.1",
     "@commitlint/config-conventional": "^12.0.1",
     "devmoji": "^2.2.0",
-    "husky": "^4.3.8",
     "jest": "^26.6.3",
     "post-merge-install": "^0.4.0",
     "prettier": "^2.2.1"

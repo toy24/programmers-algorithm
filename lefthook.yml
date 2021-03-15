@@ -1,0 +1,25 @@
+# https://github.com/Arkweid/lefthook/blob/master/docs/full_guide.md
+prepare-commit-msg:
+  commands:
+    devmoji:
+      run: npx devmoji -e
+
+commit-msg:
+  commands:
+    commitlint:
+      run: npx commitlint --edit
+
+pre-push:
+  commands:
+    jest:
+      run: npx jest
+
+post-merge:
+  commands:
+    post-merge-install:
+      run: npx post-merge-install
+
+post-rebase:
+  commands:
+    post-merge-install:
+      run: npx post-merge-install
