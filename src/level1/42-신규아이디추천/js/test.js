@@ -1,5 +1,3 @@
-const cloneDeep = require('lodash.clonedeep');
-
 const ekshin = require('./ekshin');
 
 describe('신규 아이디 추천', () => {
@@ -11,7 +9,7 @@ describe('신규 아이디 추천', () => {
     ['abcdefghijklmn.p', 'abcdefghijklmn'],
   ];
 
-  it.each(cloneDeep(data))('@ekshin', (newId, expected) => {
+  it.each([...data])('@ekshin', (newId, expected) => {
     expect(ekshin(newId)).toEqual(expected);
   });
 });
