@@ -2,24 +2,24 @@
 prepare-commit-msg:
   commands:
     devmoji:
-      run: npx devmoji -e
+      run: npx --no-install devmoji -e
 
 commit-msg:
   commands:
     commitlint:
-      run: npx commitlint --edit
+      run: npx --no-install commitlint --edit $1
 
 pre-push:
   commands:
     jest:
-      run: npx jest
+      run: npx --no-install jest
 
 post-merge:
   commands:
     post-merge-install:
-      run: npx post-merge-install
+      run: npx --no-install post-merge-install
 
 post-rebase:
   commands:
     post-merge-install:
-      run: npx post-merge-install
+      run: npx --no-install post-merge-install
