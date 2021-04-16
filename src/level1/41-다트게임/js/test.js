@@ -1,5 +1,3 @@
-const cloneDeep = require('lodash.clonedeep');
-
 const hykim = require('./hykim');
 const ekshin = require('./ekshin');
 
@@ -14,11 +12,11 @@ describe('다트 게임', () => {
     ['1D2S3T*', 59],
   ];
 
-  it.each(cloneDeep(data))('@hykim', (dartResult, expected) => {
+  it.each([...data])('@hykim', (dartResult, expected) => {
     expect(hykim(dartResult)).toEqual(expected);
   });
 
-  it.each(cloneDeep(data))('@ekshin', (dartResult, expected) => {
+  it.each([...data])('@ekshin', (dartResult, expected) => {
     expect(ekshin(dartResult)).toEqual(expected);
   });
 });
