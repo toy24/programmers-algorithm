@@ -1,5 +1,3 @@
-const cloneDeep = require('lodash.clonedeep');
-
 const ekshin = require('./ekshin');
 
 describe('다리를 지나는 트럭', () => {
@@ -9,7 +7,7 @@ describe('다리를 지나는 트럭', () => {
     [100, 100, [10, 10, 10, 10, 10, 10, 10, 10, 10, 10], 110],
   ];
 
-  it.each(cloneDeep(data))(
+  it.each([...data])(
     '@ekshin',
     (bridge_length, weight, truck_weights, expected) => {
       expect(ekshin(bridge_length, weight, truck_weights)).toEqual(expected);
