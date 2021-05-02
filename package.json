@@ -16,7 +16,7 @@
   },
   "homepage": "https://github.com/toy24/programmers-algorithm#readme",
   "devDependencies": {
-    "@arkweid/lefthook": "^0.7.2",
+    "@arkweid/lefthook": "^0.7.4",
     "@commitlint/cli": "^12.1.1",
     "@commitlint/config-conventional": "^12.1.1",
     "devmoji": "^2.2.0",
